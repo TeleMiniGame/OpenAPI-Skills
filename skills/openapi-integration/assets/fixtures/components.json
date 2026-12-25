@@ -1,0 +1,347 @@
+{
+  "bigCard": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-bigCard",
+      "total": 2,
+      "m_icon_mode": "composited",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-bigCard#request_id=demo-bigCard",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png",
+            "banner": "https://images.example/demo-a/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png"
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-bigCard#request_id=demo-bigCard",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png",
+            "banner": "https://images.example/demo-b/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png"
+          }
+        }
+      ]
+    }
+  },
+  "threeCards": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-threeCards",
+      "total": 6,
+      "m_icon_mode": "composited",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-threeCards#request_id=demo-threeCards",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png",
+            "banner": "https://images.example/demo-a/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "flash": "https://images.example/demo-a/portrait.png?badge=M"
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-threeCards#request_id=demo-threeCards",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png",
+            "banner": "https://images.example/demo-b/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "flash": "https://images.example/demo-b/portrait.png?badge=M"
+          }
+        },
+        {
+          "id": "demo-c",
+          "link": "https://play.example/en/game/demo-c/play/m?slot_id=demo-threeCards#request_id=demo-threeCards",
+          "detail": {
+            "name": "Game C",
+            "icon": "https://images.example/demo-c/icon.png",
+            "banner": "https://images.example/demo-c/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "flash": "https://images.example/demo-c/portrait.png?badge=M"
+          }
+        },
+        {
+          "id": "demo-d",
+          "link": "https://play.example/en/game/demo-d/play/m?slot_id=demo-threeCards#request_id=demo-threeCards",
+          "detail": {
+            "name": "Game D",
+            "icon": "https://images.example/demo-d/icon.png",
+            "banner": "https://images.example/demo-d/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "flash": "https://images.example/demo-d/portrait.png?badge=M"
+          }
+        },
+        {
+          "id": "demo-e",
+          "link": "https://play.example/en/game/demo-e/play/m?slot_id=demo-threeCards#request_id=demo-threeCards",
+          "detail": {
+            "name": "Game E",
+            "icon": "https://images.example/demo-e/icon.png",
+            "banner": "https://images.example/demo-e/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "flash": "https://images.example/demo-e/portrait.png?badge=M"
+          }
+        },
+        {
+          "id": "demo-f",
+          "link": "https://play.example/en/game/demo-f/play/m?slot_id=demo-threeCards#request_id=demo-threeCards",
+          "detail": {
+            "name": "Game F",
+            "icon": "https://images.example/demo-f/icon.png",
+            "banner": "https://images.example/demo-f/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "flash": "https://images.example/demo-f/portrait.png?badge=M"
+          }
+        }
+      ]
+    }
+  },
+  "bigVideo": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-bigVideo",
+      "total": 2,
+      "m_icon_mode": "composited",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-bigVideo#request_id=demo-bigVideo",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png",
+            "banner": "https://images.example/demo-a/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "video": "https://images.example/demo-a/preview.mp4"
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-bigVideo#request_id=demo-bigVideo",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png",
+            "banner": "https://images.example/demo-b/cover.png?style=fitted&badge=M",
+            "m_icon": "https://images.example/m.png",
+            "video": "https://images.example/demo-b/preview.mp4"
+          }
+        }
+      ]
+    }
+  },
+  "longBanner": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-longBanner",
+      "total": 2,
+      "m_icon_mode": "composited",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-longBanner#request_id=demo-longBanner",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png",
+            "banner": "https://images.example/demo-a/cover.png",
+            "m_icon": "https://images.example/m.png",
+            "banner_variants": [
+              {
+                "width": 720,
+                "height": 90,
+                "url": "https://images.example/demo-a/720x90.png?style=full&badge=M"
+              },
+              {
+                "width": 746,
+                "height": 90,
+                "url": "https://images.example/demo-a/746x90.png?style=full&badge=M"
+              },
+              {
+                "width": 750,
+                "height": 200,
+                "url": "https://images.example/demo-a/750x200.png?style=full&badge=M"
+              }
+            ]
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-longBanner#request_id=demo-longBanner",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png",
+            "banner": "https://images.example/demo-b/cover.png",
+            "m_icon": "https://images.example/m.png",
+            "banner_variants": [
+              {
+                "width": 720,
+                "height": 90,
+                "url": "https://images.example/demo-b/720x90.png?style=full&badge=M"
+              },
+              {
+                "width": 746,
+                "height": 90,
+                "url": "https://images.example/demo-b/746x90.png?style=full&badge=M"
+              },
+              {
+                "width": 750,
+                "height": 200,
+                "url": "https://images.example/demo-b/750x200.png?style=full&badge=M"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "gameFlow": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-gameFlow",
+      "total": 3,
+      "m_icon_mode": "overlay",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-gameFlow#request_id=demo-gameFlow",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png"
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-gameFlow#request_id=demo-gameFlow",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png"
+          }
+        },
+        {
+          "id": "demo-c",
+          "link": "https://play.example/en/game/demo-c/play/m?slot_id=demo-gameFlow#request_id=demo-gameFlow",
+          "detail": {
+            "name": "Game C",
+            "icon": "https://images.example/demo-c/icon.png"
+          }
+        }
+      ]
+    }
+  },
+  "gameCenter": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-gameCenter",
+      "total": 0,
+      "m_icon_mode": "overlay",
+      "items": [],
+      "hall_url": "https://play.example/?slot_id=demo-gameCenter#request_id=demo-gameCenter"
+    }
+  },
+  "newGames": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-newGames",
+      "total": 3,
+      "m_icon_mode": "overlay",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-newGames#request_id=demo-newGames",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png",
+            "new_game_published_at": 1700000000
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-newGames#request_id=demo-newGames",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png",
+            "new_game_published_at": 1700000000
+          }
+        },
+        {
+          "id": "demo-c",
+          "link": "https://play.example/en/game/demo-c/play/m?slot_id=demo-newGames#request_id=demo-newGames",
+          "detail": {
+            "name": "Game C",
+            "icon": "https://images.example/demo-c/icon.png",
+            "new_game_published_at": null
+          }
+        }
+      ]
+    }
+  },
+  "randomGames": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-randomGames",
+      "total": 3,
+      "m_icon_mode": "overlay",
+      "items": [
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-randomGames#request_id=demo-randomGames",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png"
+          }
+        },
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-randomGames#request_id=demo-randomGames",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png"
+          }
+        },
+        {
+          "id": "demo-c",
+          "link": "https://play.example/en/game/demo-c/play/m?slot_id=demo-randomGames#request_id=demo-randomGames",
+          "detail": {
+            "name": "Game C",
+            "icon": "https://images.example/demo-c/icon.png"
+          }
+        }
+      ]
+    }
+  },
+  "historyGames": {
+    "code": 200,
+    "data": {
+      "request_id": "demo-historyGames",
+      "total": 2,
+      "m_icon_mode": "overlay",
+      "items": [
+        {
+          "id": "demo-b",
+          "link": "https://play.example/en/game/demo-b/play/m?slot_id=demo-historyGames#request_id=demo-historyGames",
+          "detail": {
+            "name": "Game B",
+            "icon": "https://images.example/demo-b/icon.png"
+          }
+        },
+        {
+          "id": "demo-a",
+          "link": "https://play.example/en/game/demo-a/play/m?slot_id=demo-historyGames#request_id=demo-historyGames",
+          "detail": {
+            "name": "Game A",
+            "icon": "https://images.example/demo-a/icon.png"
+          }
+        }
+      ],
+      "hall_url": "https://play.example/?slot_id=demo-historyGames#request_id=demo-historyGames",
+      "history_url": "https://play.example/en/recetlyplayed?slot_id=demo-historyGames#request_id=demo-historyGames"
+    }
+  }
+}

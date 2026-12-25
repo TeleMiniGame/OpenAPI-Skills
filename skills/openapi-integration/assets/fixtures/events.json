@@ -1,0 +1,231 @@
+[
+  {
+    "component": "bigCard",
+    "slot_id": "demo-bigCard",
+    "request_id": "demo-bigCard",
+    "expected_session_id": "demo-bigCard",
+    "visible": {
+      "demo-b": 1
+    },
+    "event_id": "show",
+    "body": {
+      "slot_id": "demo-bigCard",
+      "session_id": "demo-bigCard",
+      "content_ids": "demo-b"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    }
+  },
+  {
+    "component": "threeCards",
+    "slot_id": "demo-threeCards",
+    "request_id": "demo-threeCards",
+    "expected_session_id": "demo-threeCards",
+    "visible": {
+      "demo-d": 1,
+      "demo-b": 2,
+      "demo-c": 3
+    },
+    "event_id": "show",
+    "body": {
+      "slot_id": "demo-threeCards",
+      "session_id": "demo-threeCards",
+      "content_ids": "demo-d,demo-b,demo-c",
+      "position": "1,2,3"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 3
+      }
+    }
+  },
+  {
+    "component": "threeCards",
+    "slot_id": "demo-threeCards",
+    "request_id": "demo-threeCards",
+    "expected_session_id": "demo-threeCards",
+    "visible": {
+      "demo-d": 1,
+      "demo-b": 2,
+      "demo-c": 3
+    },
+    "event_id": "click",
+    "body": {
+      "slot_id": "demo-threeCards",
+      "session_id": "demo-threeCards",
+      "content_ids": "demo-d",
+      "position": "1"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    },
+    "action": "gesture-2"
+  },
+  {
+    "component": "bigVideo",
+    "slot_id": "demo-bigVideo",
+    "request_id": "demo-bigVideo",
+    "expected_session_id": "demo-bigVideo",
+    "visible": {
+      "demo-a": 1
+    },
+    "event_id": "vplay",
+    "body": {
+      "slot_id": "demo-bigVideo",
+      "session_id": "demo-bigVideo",
+      "content_ids": "demo-a",
+      "play_start_ts": 1699999998500,
+      "play_stop_ts": 1700000000000,
+      "play_duration": 1500
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    },
+    "action": "interval-1",
+    "played": true
+  },
+  {
+    "component": "longBanner",
+    "slot_id": "demo-longBanner",
+    "request_id": "demo-longBanner",
+    "expected_session_id": "demo-longBanner",
+    "visible": {
+      "demo-b": 1
+    },
+    "event_id": "show",
+    "body": {
+      "slot_id": "demo-longBanner",
+      "session_id": "demo-longBanner",
+      "content_ids": "demo-b"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    }
+  },
+  {
+    "component": "gameCenter",
+    "slot_id": "demo-gameCenter",
+    "request_id": "demo-gameCenter",
+    "expected_session_id": "demo-gameCenter",
+    "visible": {
+      "game_center": 1
+    },
+    "event_id": "click",
+    "body": {
+      "slot_id": "demo-gameCenter",
+      "session_id": "demo-gameCenter",
+      "content_ids": "game_center"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    },
+    "action": "gesture-5",
+    "sdk_auto": true,
+    "sender": "sdk"
+  },
+  {
+    "component": "gameFlow",
+    "slot_id": "demo-gameFlow",
+    "request_id": "demo-gameFlow",
+    "expected_session_id": "demo-gameFlow",
+    "visible": {
+      "demo-c": 3
+    },
+    "event_id": "show",
+    "body": {
+      "slot_id": "demo-gameFlow",
+      "session_id": "demo-gameFlow",
+      "content_ids": "demo-c",
+      "position": "3"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    }
+  },
+  {
+    "component": "randomGames",
+    "slot_id": "demo-randomGames",
+    "request_id": "demo-randomGames",
+    "expected_session_id": "demo-randomGames",
+    "visible": {
+      "demo-a": 1,
+      "demo-c": 3
+    },
+    "event_id": "show",
+    "body": {
+      "slot_id": "demo-randomGames",
+      "session_id": "demo-randomGames",
+      "content_ids": "demo-a,demo-c"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 2
+      }
+    }
+  },
+  {
+    "component": "historyGames",
+    "slot_id": "demo-historyGames",
+    "request_id": "demo-historyGames",
+    "expected_session_id": "demo-historyGames",
+    "visible": {
+      "demo-b": 1
+    },
+    "event_id": "click",
+    "body": {
+      "slot_id": "demo-historyGames",
+      "session_id": "demo-historyGames",
+      "content_ids": "demo-b"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 1
+      }
+    },
+    "action": "gesture-8"
+  },
+  {
+    "component": "newGames",
+    "slot_id": "demo-newGames",
+    "request_id": "demo-newGames",
+    "expected_session_id": "demo-newGames",
+    "visible": {
+      "demo-a": 1,
+      "demo-b": 2
+    },
+    "event_id": "show",
+    "body": {
+      "slot_id": "demo-newGames",
+      "session_id": "demo-newGames",
+      "content_ids": "demo-a,demo-b"
+    },
+    "response": {
+      "code": 200,
+      "data": {
+        "received": 2
+      }
+    }
+  }
+]

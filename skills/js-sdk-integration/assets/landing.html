@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>游戏</title>
+    <style>
+        body { margin: 0; background: #12141b; color: #fff; font: 1rem system-ui; }
+        main { height: 100vh; height: 100dvh; box-sizing: border-box;
+            padding: env(safe-area-inset-top) env(safe-area-inset-right)
+                env(safe-area-inset-bottom) env(safe-area-inset-left); }
+        p { margin: 0; padding: 1.25rem; }
+        a { color: inherit; }
+    </style>
+</head>
+<body>
+    <main id="stage"><p role="status">正在打开游戏…</p></main>
+    <script type="module">
+        const stage = document.querySelector('#stage');
+        const status = stage.querySelector('p');
+        try {
+            const { mountLaunch } = await import('./games-sdk/minigame.js');
+            const { site } = await import('./site.js');
+            const handle = await mountLaunch(stage, site);
+            status.remove();
+            window.addEventListener('pagehide', event => {
+                if (!event.persisted) handle.destroy();
+            });
+        } catch {
+            const home = document.createElement('a');
+            home.href = './';
+            home.textContent = '返回重新选择';
+            status.textContent = '无法恢复游戏，请检查浏览器存储或重新选择。';
+            status.append(home);
+        }
+    </script>
+</body>
+</html>

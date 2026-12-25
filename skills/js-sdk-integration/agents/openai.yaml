@@ -1,0 +1,3 @@
+interface:
+  display_name: "MiniGame JavaScript SDK 接入"
+  short_description: "为网站接入 MiniGame 游戏组件，核对布局、打开方式和统计归因"

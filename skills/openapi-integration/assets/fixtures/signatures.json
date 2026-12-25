@@ -1,0 +1,122 @@
+[
+  {
+    "name": "slot-basic",
+    "kind": "slot",
+    "params": {
+      "slot_id": "demoCard",
+      "language": "en"
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "d166368058462f4a8c8ee48d45dc8f651f2d846bae52382770e2af5c1b9cef4a"
+  },
+  {
+    "name": "flow-first",
+    "kind": "slot",
+    "params": {
+      "slot_id": "demoFlow",
+      "page": 1,
+      "page_size": 20
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "abeb7322f189939c9bb55ed5ead8de5e54f81d1c52db38c737fedb1ed267cad1"
+  },
+  {
+    "name": "flow-next",
+    "kind": "slot",
+    "params": {
+      "slot_id": "demoFlow",
+      "page": 2,
+      "request_id": "demo-session",
+      "sign": "excluded",
+      "x-md-global-cid": "9007199254740993123",
+      "x-user-ip": "192.0.2.1"
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "4654392f9f1fef726ad15172ad343d298dc1b8bdeb90a7139ca4a61419dc030d"
+  },
+  {
+    "name": "history-raw",
+    "kind": "slot",
+    "params": {
+      "slot_id": "demoHistory",
+      "app_ids": "game-b, game-a,game-b  ",
+      "language": "en"
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "ebcdc9e5086660f8d3c215471ff7f47ed01cc458cb3fda3fb411355542944b89"
+  },
+  {
+    "name": "slot-utf8",
+    "kind": "slot",
+    "params": {
+      "slot_id": "demoCard",
+      "device_model": "测试 + &/=%",
+      "user_id": "0",
+      "language": "",
+      "country": null
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "7fd8db0aaf12cab817ec7c5fd01499a2e10e2b7b0608079363eb65838b1a0673"
+  },
+  {
+    "name": "show-batch",
+    "kind": "event",
+    "params": {
+      "content_ids": "demo-a,demo-b",
+      "slot_id": "demoThree",
+      "position": "1,3",
+      "event_id": "show",
+      "session_id": "demo-session",
+      "display_duration": 3
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "7867082387ce4b8eae33030e5de77b42b5ca9246ec53af395d441bd79f1b5630"
+  },
+  {
+    "name": "click",
+    "kind": "event",
+    "params": {
+      "slot_id": "demoCenter",
+      "event_id": "click",
+      "content_ids": "game_center",
+      "app_id": "invalid.example.demo"
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "3e58f2d45aef18daa26ec63f9776f8a38954697ac1ef2aac9732e6e49b753169"
+  },
+  {
+    "name": "vplay-ms",
+    "kind": "event",
+    "params": {
+      "event_id": "vplay",
+      "slot_id": "demoVideo",
+      "content_ids": "demo-a",
+      "play_start_ts": 1699999998500,
+      "play_stop_ts": 1700000000000,
+      "play_duration": 1500
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "bf73876e6d29e261255c9d43ae7ec3ff58408cc779d2db8dffbd33c71ef308de"
+  },
+  {
+    "name": "zero-signing-only",
+    "kind": "event",
+    "params": {
+      "event_id": "show",
+      "slot_id": "demoCard",
+      "content_ids": "demo-a",
+      "display_duration": 0
+    },
+    "api_key": "fixture-only",
+    "ts": 1700000000,
+    "expected": "2d60d388b881d91487b11e1ef2922157f6f8bf4f856b673598d8d7cb01920617"
+  }
+]
